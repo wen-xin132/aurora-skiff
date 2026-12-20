@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Skiff — night mail over the fjords</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Aurora Skiff flight game canvas"></canvas>
+
+  <section id="briefing" class="panel">
+    <p class="eyebrow">NORTHLIGHT MAIL SERVICE · EST. 1962</p>
+    <h1>Fly the night mail<br>under the aurora.</h1>
+    <p class="lede">Pilot the little seaplane <em>Aurora Skiff</em> down a moonlit fjord, thread the lantern rings the villages hang for you, skim the water for style, and set her down on the home buoy before the fuel — or the storm — runs out.</p>
+    <div class="routes" role="group" aria-label="Choose a route">
+      <button data-route="0" class="route chosen"><strong>1 · Aurora Mail</strong><span>8 lantern rings · calm air · learn the fjord</span></button>
+      <button data-route="1" class="route"><strong>2 · Storm Lanterns</strong><span>10 rings · rain squalls · gusting crosswind</span></button>
+      <button data-route="2" class="route"><strong>3 · Eclipse Run</strong><span>12 rings · short fuel · a black sun at dawn</span></button>
+    </div>
+    <button id="launch">Start engine &amp; take off</button>
+    <p class="keys">Mouse or <b>←→↑↓ / A D W S</b> steer &amp; climb · <b>Shift / Ctrl</b> throttle · <b>Space</b> flare for landing · <b>C</b> camera · <b>P</b> pause · <b>M</b> mute · <b>R</b> restart</p>
+    <p class="tip">Thread rings dead-centre for combo multipliers. Low passes over the water earn skim bonuses — but the rocks are unforgiving.</p>
+  </section>
+
+  <section id="debrief" class="panel hidden">
+    <p class="eyebrow" id="debrief-eyebrow">MAIL DELIVERED</p>
+    <h2 id="debrief-title">The villages have their letters</h2>
+    <p id="debrief-body"></p>
+    <div id="debrief-stats"></div>
+    <button id="again">Fly it again</button>
+    <button id="tomenu" class="ghost">Back to briefing</button>
+  </section>
+
+  <div id="paused" class="hidden">PAUSED — press P to resume</div>
+</main>
+<script src="src/aurora-skiff.js"></script>
+</body>
+</html>
